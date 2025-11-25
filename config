@@ -1,0 +1,59 @@
+{
+  "layer": "bottom",
+  "position": "top",
+  
+  "margin-bottom": 0,
+  "margin-top": 0,
+  "margin-right": 0,
+  "margin-left": 0,
+  
+  "height": 24,
+  "spacing": 5,
+  
+  "modules-left": [
+    "hyprland/workspaces"
+  ],
+
+  "modules-center": [ 
+    "hyprland/window"
+  ],
+
+  "tray": {
+    "spacing": 10,
+    "tooltip": false
+  },
+
+  "modules-right": [
+    "network",
+    "cpu",
+    "memory",
+    "battery",
+    "pulseaudio",
+    "clock"
+  ],
+
+   "cpu": {
+    "format": " {usage}%",
+    "tooltip": true
+  },
+
+    "memory": {
+    "format": " {used:0.1f}G/{total:0.1f}G",
+    "tooltip": true
+  },
+
+  "battery": {
+    "format": "  {capacity}%",
+    "format-full": "  {capacity}%",
+    "format-charging": " {capacity}%",
+    "tooltip": true
+  },
+
+    "pulseaudio": {
+    "format": " {volume}%",
+    "format-muted": "Muted",
+    "tooltip": false
+  }
+
+
+}
